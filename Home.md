@@ -1,0 +1,1 @@
+![lego]([[https://github.com/TTraum/repository/blob/weekly-log/img/legoprofect.jpb|alt=lego]])
